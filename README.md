@@ -1,81 +1,79 @@
-# One Prompt Anime Studio
+# One Prompt Anime Studio — prompt-to-video upgrade
 
-Turn one premise and a storyline into a production-ready anime visual-story plan. The toolkit structures original characters, dramatic beats, scene prompts, motion direction, narration and sound cues for an external video generator. **Google Flow / Gemini is the default generation target**; this repository does not call an AI service or require API keys.
-
-## Pipeline
-
-```mermaid
-flowchart TD
-  A[One prompt + storyline] --> B[Story bible]
-  B --> C[Beat sheet]
-  C --> D[Scene breakdown]
-  D --> E[Anime visual prompts]
-  D --> F[Fight choreography]
-  D --> G[Horror jump-scare design]
-  E --> H[Narration + captions]
-  F --> H
-  G --> H
-  H --> I[Scene JSON]
-  I --> J[Validate timing + structure]
-  J --> K[Generate clips in Google Flow / Gemini]
-  K --> L[Assemble with emitted FFmpeg script]
-  L --> M[QA: continuity, pacing, audio, framing]
-```
-
-## Quickstart
-
-Requires Python 3.9+ and FFmpeg only when rendering the final video. The CLI itself uses only the Python standard library.
+One prompt in, a finished vertical (720×1280) anime reel out: story scenes,
+scene clips, narration, burned-in captions and final assembly in a single
+command. No watermark on any path.
 
 ```bash
-# Validate either complete example
-python studio.py validate examples/last-shadow-duel/scenes.json
-python studio.py validate examples/mummy-ka-voice-note/scenes.json
+# Fully offline, no API key (template story + local renderer + flite TTS)
+python studio.py create "A night guard finds wet footprints in a lift that
+  stops on a floor that does not exist" --outdir out
 
-# Emit a shell script expecting scene-01.mp4, scene-02.mp4, ...
-python studio.py assemble examples/last-shadow-duel/scenes.json
+# Best quality: Gemini writes scenes + narrates, Veo generates the clips
+export GEMINI_API_KEY=...            # Google AI Studio key, Veo access
+python studio.py create "your prompt" --outdir out --backend veo
 
-# Choose a different output script and final filename
-python studio.py assemble examples/mummy-ka-voice-note/scenes.json --script build-horror.sh --output horror-final.mp4
+# Use a Gemini Pro / Flow subscription instead of an API key (guided):
+python studio.py create "your prompt" --outdir out --backend flow
+# -> writes out/clips/FLOW-PROMPTS.md; generate each clip in Flow, save as
+#    scene-01.mp4 ... in out/clips/, re-run the same command to finish.
 ```
 
-Run the emitted script from the directory containing the rendered clips. Each clip should be rendered at **720p vertical (720×1280), 9:16**, with a maximum duration of **8 seconds**. The default external generator target is Google Flow / Gemini. Generate one clip per scene using that scene's `image_prompt` and `motion_prompt`; preserve the listed character designs, setting and action.
+Output folder: `final.mp4`, `scenes.json`, `captions.srt`, `clips/`,
+`audio/`, `prompt.txt`.
+
+## Pipeline stages (each also a standalone command)
+
+| Stage | Command | Options |
+|---|---|---|
+| Prompt → scenes | `prompt` | `--llm auto\|gemini\|openai\|template` |
+| Scenes → clips | `generate` | `--backend local\|veo\|flow` |
+| Narration | `narrate` | `--tts auto\|gemini\|openai\|flite\|none` |
+| Captions | `captions` | writes timed `.srt` from narration |
+| Assembly | `assemble` | trims clips, pads narration, burns captions |
+| Everything | `create` | all of the above, one prompt |
+| Check | `validate` | scene timing/structure rules |
+
+`auto` picks Gemini if `GEMINI_API_KEY` is set, else OpenAI if
+`OPENAI_API_KEY` is set, else the built-in template / flite.
+
+## Keys, costs and honest limits
+
+- **No key needed** for the default path. Requirements: Python 3.9+,
+  FFmpeg (with libflite + libass), Pillow for the local renderer
+  (`pip install pillow`).
+- **Local renderer** is a procedural stylised-2D anime renderer (layered
+  silhouettes, weather, hero figure, camera push-in). It always works and
+  never watermarks, but it is **not** AI-generated footage and will not
+  match Gemini/Veo visual quality. Use it for drafts, timing tests and
+  zero-cost runs. Render time is roughly 1–2 minutes for a 25s reel on a
+  small VM.
+- **Template story writer** produces a fixed 6-beat structure
+  (hook/escalation/escalation/twist/climax/cta, 25s) in horror, action or
+  romance, seeded by your premise. For a story that truly follows your
+  prompt's specifics, use an LLM key.
+- **Veo (`--backend veo`)** needs a Google AI Studio `GEMINI_API_KEY` with
+  Veo access and quota/billing. A Gemini Pro subscription and its Flow
+  credits are a **separate** product and do not grant API access — that is
+  what `--backend flow` (guided, manual download per clip) is for.
+  Model is configurable: `VEO_MODEL` (default
+  `veo-3.1-fast-generate-preview`; preview model IDs change — check
+  Google's docs if generation starts failing). Veo clip lengths are
+  4/6/8s; assembly trims to scene duration. Character consistency across
+  independently generated clips is not guaranteed.
+- **Gemini TTS** (`GEMINI_TTS_MODEL`, default
+  `gemini-2.5-flash-preview-tts`, voice `Kore`) and **OpenAI TTS**
+  (`OPENAI_TTS_MODEL`, default `gpt-4o-mini-tts`) need their keys and are
+  billed per use. **flite** is free and offline but robotic; it is the
+  fallback so narration never blocks a render.
+- **LLM scene writing**: `GEMINI_TEXT_MODEL` (default `gemini-2.5-flash`)
+  or `OPENAI_MODEL` (default `gpt-4o-mini`).
+- Keys are read from environment variables only. Never commit a key.
 
 ## Scene contract
 
-Each scene object contains exactly the required production fields:
-
-| Field | Meaning |
-| --- | --- |
-| `scene` | Positive scene number, in sequence |
-| `beat` | `hook`, `escalation`, `twist`, `climax`, or `cta` |
-| `duration_s` | Positive seconds; maximum 8 |
-| `characters` | Array of original character names |
-| `setting` | Location and atmosphere |
-| `action` | Visible dramatic action |
-| `camera` | Framing, lens feel and movement |
-| `image_prompt` | Still-image prompt for the scene |
-| `motion_prompt` | Motion and temporal direction |
-| `narration` | Spoken narration or empty string |
-| `sfx_cue` | Sound-design cue |
-
-The hook is the one intentional timing exception to the normal 4–8 second scene target: it must be **3 seconds or less** to land immediately. All other scenes should be 4–8 seconds. The climax must begin between 70% and 85% of the complete runtime. The CLI checks this aggregate timing rule; JSON Schema handles per-scene shape and bounds.
-
-## Toolkit
-
-- `skills/`: eight focused prompt-design and production skills, each with purpose, inputs, outputs, rules and an example.
-- `schema/scene.schema.json`: JSON Schema for scene records.
-- `studio.py`: dependency-free validator and FFmpeg script emitter.
-- `examples/`: two complete, validated original stories.
-
-## Production principles
-
-- Original characters and settings only; do not borrow existing franchises, characters, signature designs or story worlds.
-- Vertical 9:16 is the default. Compose faces, silhouettes, action and captions for a phone screen.
-- Keep each generated scene at or below 8 seconds; split complex action into readable shots.
-- Treat image and motion prompts as complementary: the first defines a stable frame, the second defines change over time.
-- Horror jump scares are deliberate punctuation, not constant noise. The horror example uses no more than two.
-- Review continuity, readable action, safe framing, caption timing and audio peaks before publishing.
-
-## CLI behavior
-
-`validate` exits non-zero with actionable errors when required fields, beat names, durations, hook timing, sequence numbers or climax placement are invalid. `assemble` validates first, then writes a portable Bash script that normalizes the scene clips to 720×1280 at 30 fps and concatenates them in order. It does not generate video or invoke a remote model.
+Same as before: each scene has `scene, beat, duration_s, characters,
+setting, action, camera, image_prompt, motion_prompt, narration, sfx_cue`.
+Hook ≤3s, every scene ≤8s, exactly one climax starting at 70–85% of the
+runtime. Existing `scenes.json` files (e.g. the two examples) work with
+`generate` / `narrate` / `captions` / `assemble` unchanged.
