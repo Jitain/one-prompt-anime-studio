@@ -1,0 +1,82 @@
+[
+  {
+    "scene": 1,
+    "beat": "hook",
+    "duration_s": 3,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rain-soaked rooftop above a sleeping city",
+    "action": "The brothers' shadows turn toward each other before either brother moves.",
+    "camera": "Low vertical wide shot, quick push toward the shadows.",
+    "image_prompt": "Original cinematic anime, vertical 9:16, Iro in ash coat and Nao in indigo scarf on opposite ends of a wet rooftop, their independent shadows meeting at center, cobalt rain light, sharp silhouettes, no text.",
+    "motion_prompt": "Shadows twitch first, stretch across the roof, then snap back as both brothers turn.",
+    "narration": "The shadows arrived first.",
+    "sfx_cue": "Rain hiss, reversed low whisper."
+  },
+  {
+    "scene": 2,
+    "beat": "escalation",
+    "duration_s": 5,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop, broken antenna and puddles",
+    "action": "Iro advances; Nao circles right and draws a crescent blade of shadow.",
+    "camera": "Side-on medium-wide tracking shot, keep Iro left and Nao right.",
+    "image_prompt": "Original anime action frame, Iro copper eyes and ash coat facing Nao silver eyes and indigo scarf, rooftop antenna, rain streaks, strong rim lighting, vertical 9:16.",
+    "motion_prompt": "Iro steps forward twice; Nao pivots and pulls a crescent of darkness from the puddle, scarf whipping in the wind.",
+    "narration": "You always did hide behind tricks.",
+    "sfx_cue": "Wet footfalls, shadow blade unfurl."
+  },
+  {
+    "scene": 3,
+    "beat": "twist",
+    "duration_s": 5,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop ledge under a flickering red beacon",
+    "action": "Nao lowers his guard and deliberately casts his own shadow toward Iro.",
+    "camera": "Slow dolly in from over Iro's shoulder, reveal the offered shadow.",
+    "image_prompt": "Original anime close-medium composition, Nao's silver eyes calm, his shadow extended like a ribbon toward Iro, red beacon reflection, rain, vertical 9:16.",
+    "motion_prompt": "Nao opens his empty hand; the shadow peels away from his feet and reaches Iro.",
+    "narration": "Then cut what you came for.",
+    "sfx_cue": "Beacon buzz, rain briefly muffled."
+  },
+  {
+    "scene": 4,
+    "beat": "escalation",
+    "duration_s": 5,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop center, rain easing",
+    "action": "Iro's blade stops above the offered shadow; his grip trembles as Nao steps closer.",
+    "camera": "Tight hand insert to eye-line two-shot, restrained handheld drift.",
+    "image_prompt": "Original anime dramatic two-shot, Iro's blade hovering over Nao's detached shadow, brothers framed by city glow, emotional restraint, vertical 9:16.",
+    "motion_prompt": "Blade trembles; Nao takes one measured step; Iro's shoulders lower but his eyes sharpen.",
+    "narration": "I won't take you with it.",
+    "sfx_cue": "Metal tremor, single heartbeat."
+  },
+  {
+    "scene": 5,
+    "beat": "climax",
+    "duration_s": 5,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop at first break in the clouds",
+    "action": "Iro cuts the shadow cleanly; Nao remains unharmed as both shadows settle beneath their owners.",
+    "camera": "Whip-pan to the cut, then locked symmetrical wide shot.",
+    "image_prompt": "Original anime climax, a thin line of white light cleaves a black shadow ribbon between two brothers, Iro and Nao unharmed, dawn breaking through rain clouds, vertical 9:16, vivid restrained energy.",
+    "motion_prompt": "One precise slash; the shadow ribbon separates into harmless motes and reconnects beneath both brothers.",
+    "narration": "I came to end the curse, not my brother.",
+    "sfx_cue": "Sharp air-cut, falling droplets, warm resolving tone."
+  }
+]

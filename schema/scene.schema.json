@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Jitain/one-prompt-anime-studio/blob/main/schema/scene.schema.json",
+  "title": "Anime Studio Scene",
+  "description": "One original, generator-ready vertical anime scene. The CLI enforces cross-scene climax placement and hook timing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scene", "beat", "duration_s", "characters", "setting", "action", "camera", "image_prompt", "motion_prompt", "narration", "sfx_cue"],
+  "properties": {
+    "scene": {"type": "integer", "minimum": 1},
+    "beat": {"type": "string", "enum": ["hook", "escalation", "twist", "climax", "cta"]},
+    "duration_s": {"type": "number", "exclusiveMinimum": 0, "maximum": 8},
+    "characters": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
+    "setting": {"type": "string", "minLength": 1},
+    "action": {"type": "string", "minLength": 1},
+    "camera": {"type": "string", "minLength": 1},
+    "image_prompt": {"type": "string", "minLength": 1},
+    "motion_prompt": {"type": "string", "minLength": 1},
+    "narration": {"type": "string"},
+    "sfx_cue": {"type": "string", "minLength": 1}
+  }
+}

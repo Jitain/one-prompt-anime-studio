@@ -1,0 +1,77 @@
+[
+  {
+    "scene": 1,
+    "beat": "hook",
+    "duration_s": 3,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Small apartment kitchen at 2:13 a.m.",
+    "action": "A phone lights up by itself with an unheard voice note marked as received.",
+    "camera": "Top-down close shot, fast rack focus from dark doorway to phone.",
+    "image_prompt": "Original horror anime frame, vertical 9:16, lone phone glowing on a kitchen table, Mira's silhouette at frame edge, cold moonlight, deep negative space, no legible brand marks or text.",
+    "motion_prompt": "Screen wakes without touch; waveform pulses once in an otherwise still room.",
+    "narration": "I never sent a voice note.",
+    "sfx_cue": "Phone vibration, room tone cuts."
+  },
+  {
+    "scene": 2,
+    "beat": "escalation",
+    "duration_s": 5,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen, hallway beyond left frame",
+    "action": "Mira plays the note; the waveform moves but the speaker stays silent.",
+    "camera": "Over-shoulder close-up, slow push toward the speaker grille.",
+    "image_prompt": "Original anime suspense frame, Mira with short ink-black bob and mustard cardigan, phone held near her ear, unlit hallway behind, desaturated blue-green palette, vertical 9:16.",
+    "motion_prompt": "Mira taps play; the waveform advances while she hears only faint static.",
+    "narration": "It was recorded tomorrow.",
+    "sfx_cue": "Soft static, distant pipe knock."
+  },
+  {
+    "scene": 3,
+    "beat": "escalation",
+    "duration_s": 5,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen doorway and dark hallway",
+    "action": "A second waveform appears beneath the first, moving in the rhythm of a breath.",
+    "camera": "Locked medium shot with phone foreground and hallway depth.",
+    "image_prompt": "Original horror anime composition, phone foreground with two abstract audio waveforms, Mira frozen behind it, hallway swallowed by darkness, vertical 9:16.",
+    "motion_prompt": "The lower waveform swells and contracts; Mira slowly looks toward the hallway.",
+    "narration": "There was someone breathing beside the microphone.",
+    "sfx_cue": "Low breath texture, refrigerator hum fades."
+  },
+  {
+    "scene": 4,
+    "beat": "twist",
+    "duration_s": 5,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen, doorway now empty",
+    "action": "The note plays Mira's own voice whispering from the phone: “Don't turn around.”",
+    "camera": "Extreme close-up on Mira's eye reflected in the black screen.",
+    "image_prompt": "Original psychological horror anime close-up, Mira's eye reflected in a dark phone screen, a vague doorway shape behind her, restrained detail, vertical 9:16.",
+    "motion_prompt": "The reflection shifts a fraction after Mira stops moving; she grips the phone tighter.",
+    "narration": "That was my voice.",
+    "sfx_cue": "Whisper close-miked, single bass pulse."
+  },
+  {
+    "scene": 5,
+    "beat": "climax",
+    "duration_s": 5,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen, darkness pooling behind her",
+    "action": "A pale hand-shaped shadow rises on the wall behind Mira; she turns and the wall is blank.",
+    "camera": "Slow push toward wall, sudden whip-pan to Mira's empty doorway.",
+    "image_prompt": "Original horror anime climax, Mira turning toward a blank kitchen wall, pale hand-shaped shadow just dissolving, high contrast moonlight, no gore, vertical 9:16.",
+    "motion_prompt": "Shadow fingers unfold behind her, then vanish as she turns; hold on the empty wall.",
+    "narration": "The message ended. The breathing didn't.",
+    "sfx_cue": "One sharp breath hit, then hard silence."
+  }
+]
