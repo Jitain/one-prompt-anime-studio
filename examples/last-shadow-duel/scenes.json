@@ -7,76 +7,188 @@
       "Iro",
       "Nao"
     ],
-    "setting": "Rain-soaked rooftop above a sleeping city",
+    "setting": "Rain-soaked rooftop above sleeping city",
     "action": "The brothers' shadows turn toward each other before either brother moves.",
     "camera": "Low vertical wide shot, quick push toward the shadows.",
-    "image_prompt": "Original cinematic anime, vertical 9:16, Iro in ash coat and Nao in indigo scarf on opposite ends of a wet rooftop, their independent shadows meeting at center, cobalt rain light, sharp silhouettes, no text.",
-    "motion_prompt": "Shadows twitch first, stretch across the roof, then snap back as both brothers turn.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Iro and Nao face each other across a wet rooftop, their independent shadows meeting at center, cobalt rain light, sharp silhouettes. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Both shadows twitch, stretch across the roof, then snap back as the brothers turn. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "The shadows arrived first.",
     "sfx_cue": "Rain hiss, reversed low whisper."
   },
   {
     "scene": 2,
     "beat": "escalation",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Iro",
       "Nao"
     ],
-    "setting": "Rooftop, broken antenna and puddles",
-    "action": "Iro advances; Nao circles right and draws a crescent blade of shadow.",
-    "camera": "Side-on medium-wide tracking shot, keep Iro left and Nao right.",
-    "image_prompt": "Original anime action frame, Iro copper eyes and ash coat facing Nao silver eyes and indigo scarf, rooftop antenna, rain streaks, strong rim lighting, vertical 9:16.",
-    "motion_prompt": "Iro steps forward twice; Nao pivots and pulls a crescent of darkness from the puddle, scarf whipping in the wind.",
+    "setting": "Rooftop beside broken antenna and puddles",
+    "action": "Iro advances while Nao circles right, testing distance without striking.",
+    "camera": "Side-on medium-wide tracking shot, Iro held frame-left and Nao frame-right.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Iro in ash-gray coat steps into foreground; Nao in indigo scarf waits near a broken antenna, copper and silver eyes catching lightning, rain-slick reflections. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Iro takes two measured steps; Nao shifts laterally, scarf trailing, both settle into guarded stances. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "You always did hide behind tricks.",
-    "sfx_cue": "Wet footfalls, shadow blade unfurl."
+    "sfx_cue": "Wet footfalls, distant thunder."
   },
   {
     "scene": 3,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop puddle field under cold blue rain",
+    "action": "Nao draws a crescent blade of shadow from a puddle and sends it skimming toward Iro.",
+    "camera": "Low lateral dolly, track the blade without losing both fighters.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. A crescent of black shadow rises from reflective water between the brothers, dramatic cobalt rim light and crisp anime silhouettes. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Nao pivots and pulls the shadow upward; it glides low across the puddles as Iro turns his shoulder to evade. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "Then show me something real.",
+    "sfx_cue": "Shadow blade unfurl, water slicing."
+  },
+  {
+    "scene": 4,
     "beat": "twist",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Iro",
       "Nao"
     ],
     "setting": "Rooftop ledge under a flickering red beacon",
     "action": "Nao lowers his guard and deliberately casts his own shadow toward Iro.",
-    "camera": "Slow dolly in from over Iro's shoulder, reveal the offered shadow.",
-    "image_prompt": "Original anime close-medium composition, Nao's silver eyes calm, his shadow extended like a ribbon toward Iro, red beacon reflection, rain, vertical 9:16.",
-    "motion_prompt": "Nao opens his empty hand; the shadow peels away from his feet and reaches Iro.",
+    "camera": "Slow over-shoulder push from behind Iro, reveal the offered shadow.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Nao stands open-palmed beneath a red beacon, his long shadow stretching toward Iro like a dark ribbon, rain beads on fabric. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Nao opens his hand; the shadow peels away from his feet and reaches across the rooftop, while Iro remains still. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "Then cut what you came for.",
     "sfx_cue": "Beacon buzz, rain briefly muffled."
   },
   {
-    "scene": 4,
+    "scene": 5,
     "beat": "escalation",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Iro",
       "Nao"
     ],
     "setting": "Rooftop center, rain easing",
-    "action": "Iro's blade stops above the offered shadow; his grip trembles as Nao steps closer.",
-    "camera": "Tight hand insert to eye-line two-shot, restrained handheld drift.",
-    "image_prompt": "Original anime dramatic two-shot, Iro's blade hovering over Nao's detached shadow, brothers framed by city glow, emotional restraint, vertical 9:16.",
-    "motion_prompt": "Blade trembles; Nao takes one measured step; Iro's shoulders lower but his eyes sharpen.",
-    "narration": "I won't take you with it.",
-    "sfx_cue": "Metal tremor, single heartbeat."
+    "action": "Iro tests the detached shadow with the tip of his blade; it recoils like a living thing.",
+    "camera": "Tight insert on blade tip, rack focus to Nao's face.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. A narrow blade touches a rippling shadow ribbon between the brothers, red beacon reflected in wet concrete, tense eye-line composition. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. The blade touches; the shadow ripples backward and curls around the steel without touching Nao. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "It still knows your fear.",
+    "sfx_cue": "Metal tick, low pulsing bass."
   },
   {
-    "scene": 5,
+    "scene": 6,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop beside a cracked skylight",
+    "action": "Nao explains through gesture that the shadow is bound to the curse, not to his body.",
+    "camera": "Slow arc around a balanced two-shot, keep rooftop geometry consistent.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Iro's blade lowered at frame-left, Nao's open hand at frame-right, faint dark threads connecting shadow to rooftop cracks, dramatic red-blue contrast. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Nao traces the thread in the air; the shadow responds while both brothers hold position. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "The curse follows the cut.",
+    "sfx_cue": "Rain drip, faint glass resonance."
+  },
+  {
+    "scene": 7,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop edge above a narrow alley",
+    "action": "A sudden gust throws both shadows across the wall, briefly making one towering figure.",
+    "camera": "Tilt up from the brothers to the looming joined silhouette.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Two human shadows merge into a towering horned silhouette on a rain-dark wall, brothers small below, high-contrast lightning backlight. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Wind surges; the shadows fuse and loom for a beat, then split as the beacon flickers. No physical creature appears. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "It wants us to mistake it for you.",
+    "sfx_cue": "Wind slam, deep shadow swell."
+  },
+  {
+    "scene": 8,
+    "beat": "twist",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop center, beacon failing",
+    "action": "Nao steps into the open and offers the shadow fully, revealing a small mark where it detached.",
+    "camera": "Measured push-in to Nao's hand, then rack focus to Iro.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Nao's open palm and a faint crescent mark at his feet, Iro blurred behind, rain droplets suspended in dramatic light. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Nao takes one step forward; the shadow ribbon lies still between them as the beacon dies. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "I trust you to see the difference.",
+    "sfx_cue": "Beacon clicks off, single heartbeat."
+  },
+  {
+    "scene": 9,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop under a break in the clouds",
+    "action": "Iro raises his blade but hesitates, seeing their childhood hand signal reflected in the puddle.",
+    "camera": "Close-up on Iro's copper eyes, tilt down to puddle reflection.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Iro's face and a puddle reflection showing the brothers as children in silhouette, subdued warm light entering cold rain scene. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Iro's grip tightens, loosens, then steadies; a ripple distorts and restores the reflection. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "I remember who you are.",
+    "sfx_cue": "Soft piano note, rain taper."
+  },
+  {
+    "scene": 10,
     "beat": "climax",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Iro",
       "Nao"
     ],
     "setting": "Rooftop at first break in the clouds",
-    "action": "Iro cuts the shadow cleanly; Nao remains unharmed as both shadows settle beneath their owners.",
+    "action": "Iro cuts only the shadow ribbon with one precise stroke; Nao remains unharmed.",
     "camera": "Whip-pan to the cut, then locked symmetrical wide shot.",
-    "image_prompt": "Original anime climax, a thin line of white light cleaves a black shadow ribbon between two brothers, Iro and Nao unharmed, dawn breaking through rain clouds, vertical 9:16, vivid restrained energy.",
-    "motion_prompt": "One precise slash; the shadow ribbon separates into harmless motes and reconnects beneath both brothers.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. A thin line of white light cleaves a black shadow ribbon between two brothers, both unharmed, dawn breaking through rain clouds, vivid restrained energy. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. One precise slash; the ribbon separates into harmless motes and reconnects beneath both brothers, camera settles into stillness. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "I came to end the curse, not my brother.",
     "sfx_cue": "Sharp air-cut, falling droplets, warm resolving tone."
+  },
+  {
+    "scene": 11,
+    "beat": "cta",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop in clear dawn light",
+    "action": "The brothers stand side by side as their shadows finally move in sync.",
+    "camera": "Slow pullback from medium two-shot to vertical wide frame.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Iro and Nao stand shoulder to shoulder, ash coat and indigo scarf lifted by a gentle dawn breeze, two aligned shadows, golden rim light. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Their shadows settle beneath their feet; Nao offers a hand and Iro accepts, no further combat. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "This time, we leave together.",
+    "sfx_cue": "Gentle wind, resolving strings."
+  },
+  {
+    "scene": 12,
+    "beat": "cta",
+    "duration_s": 6,
+    "characters": [
+      "Iro",
+      "Nao"
+    ],
+    "setting": "Rooftop stairwell overlooking waking city",
+    "action": "They descend together, leaving the rooftop and the broken curse behind.",
+    "camera": "Static high-angle shot, hold as they exit frame bottom.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Empty rain-bright rooftop, abandoned beacon and two fading footprints, warm sunrise beyond the skyline, cinematic anime atmosphere. Character continuity: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. The brothers walk down the stairwell together; hold on the empty rooftop as the last shadow motes fade. Preserve exact character designs: Iro: older brother, lean build, ash-gray long coat, copper eyes, black hair tied low. Nao: younger brother, athletic build, indigo scarf, silver eyes, tousled black hair. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "Some bonds survive the blade.",
+    "sfx_cue": "Footsteps recede, final soft chime."
   }
 ]

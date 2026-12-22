@@ -9,69 +9,174 @@
     "setting": "Small apartment kitchen at 2:13 a.m.",
     "action": "A phone lights up by itself with an unheard voice note marked as received.",
     "camera": "Top-down close shot, fast rack focus from dark doorway to phone.",
-    "image_prompt": "Original horror anime frame, vertical 9:16, lone phone glowing on a kitchen table, Mira's silhouette at frame edge, cold moonlight, deep negative space, no legible brand marks or text.",
-    "motion_prompt": "Screen wakes without touch; waveform pulses once in an otherwise still room.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. A lone phone glows on a kitchen table, Mira's silhouette at frame edge, cold moonlight and deep negative space. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Screen wakes without touch; waveform pulses once in an otherwise still room. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "I never sent a voice note.",
     "sfx_cue": "Phone vibration, room tone cuts."
   },
   {
     "scene": 2,
     "beat": "escalation",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Mira"
     ],
     "setting": "Kitchen, hallway beyond left frame",
     "action": "Mira plays the note; the waveform moves but the speaker stays silent.",
-    "camera": "Over-shoulder close-up, slow push toward the speaker grille.",
-    "image_prompt": "Original anime suspense frame, Mira with short ink-black bob and mustard cardigan, phone held near her ear, unlit hallway behind, desaturated blue-green palette, vertical 9:16.",
-    "motion_prompt": "Mira taps play; the waveform advances while she hears only faint static.",
+    "camera": "Over-shoulder close-up, slow push toward speaker grille.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira holds the phone near her ear, unlit hallway behind her, desaturated blue-green palette and dramatic underlight. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Her thumb taps play; the waveform advances while her expression shifts from confusion to concentration. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "It was recorded tomorrow.",
     "sfx_cue": "Soft static, distant pipe knock."
   },
   {
     "scene": 3,
     "beat": "escalation",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Mira"
     ],
     "setting": "Kitchen doorway and dark hallway",
     "action": "A second waveform appears beneath the first, moving in the rhythm of a breath.",
-    "camera": "Locked medium shot with phone foreground and hallway depth.",
-    "image_prompt": "Original horror anime composition, phone foreground with two abstract audio waveforms, Mira frozen behind it, hallway swallowed by darkness, vertical 9:16.",
-    "motion_prompt": "The lower waveform swells and contracts; Mira slowly looks toward the hallway.",
-    "narration": "There was someone breathing beside the microphone.",
+    "camera": "Locked medium shot, phone foreground and hallway depth.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Phone foreground with two abstract audio waveforms, Mira frozen behind it, hallway swallowed by darkness, narrow moonbeam across her cardigan. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. The lower waveform swells and contracts; Mira slowly looks toward the hallway without moving her feet. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "Someone was breathing beside the microphone.",
     "sfx_cue": "Low breath texture, refrigerator hum fades."
   },
   {
     "scene": 4,
     "beat": "twist",
-    "duration_s": 5,
+    "duration_s": 6,
     "characters": [
       "Mira"
     ],
-    "setting": "Kitchen, doorway now empty",
-    "action": "The note plays Mira's own voice whispering from the phone: “Don't turn around.”",
+    "setting": "Kitchen table, doorway now empty",
+    "action": "The note plays Mira's own voice whispering, “Don't turn around.”",
     "camera": "Extreme close-up on Mira's eye reflected in the black screen.",
-    "image_prompt": "Original psychological horror anime close-up, Mira's eye reflected in a dark phone screen, a vague doorway shape behind her, restrained detail, vertical 9:16.",
-    "motion_prompt": "The reflection shifts a fraction after Mira stops moving; she grips the phone tighter.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira's eye reflected in a dark phone screen, vague doorway shape behind her, restrained detail and hard dramatic lighting. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. The reflection shifts a fraction after Mira stops moving; she grips the phone tighter. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "That was my voice.",
     "sfx_cue": "Whisper close-miked, single bass pulse."
   },
   {
     "scene": 5,
-    "beat": "climax",
-    "duration_s": 5,
+    "beat": "escalation",
+    "duration_s": 6,
     "characters": [
       "Mira"
     ],
-    "setting": "Kitchen, darkness pooling behind her",
+    "setting": "Kitchen, narrow view toward hallway",
+    "action": "Mira checks the recording details and sees tomorrow's date with no sender identity.",
+    "camera": "Macro insert on phone edge, slow rack focus to Mira's face.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Phone held in Mira's hand, abstract date bars without readable text, her worried face reflected in glass, cold cinematic shadows. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Her thumb scrolls once; the anonymous sender field remains blank, screen glow catches her eyes. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "No sender. No number. Just tomorrow.",
+    "sfx_cue": "Soft interface tap, distant clock tick."
+  },
+  {
+    "scene": 6,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen sink and dark window",
+    "action": "A faint tapping repeats from inside the phone speaker, matching a tap Mira makes on the table.",
+    "camera": "Side profile medium close-up, slow lateral drift.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira beside the sink, phone on table, dark window reflecting the room, tiny droplets on glass, dramatic moonlit edge lighting. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Mira taps the table twice; a delayed pair of taps answers from the phone speaker, her hand freezes. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "It copied the sound I made.",
+    "sfx_cue": "Two wooden taps, delayed metallic reply."
+  },
+  {
+    "scene": 7,
+    "beat": "twist",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen table, hallway in deep background",
+    "action": "The phone screen goes black, but a small waveform continues moving in its reflection.",
+    "camera": "Static centered composition, slow push toward the black glass.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Black phone screen reflecting Mira and the empty hallway, a faint waveform visible only in reflection, high-contrast cinematic anime lighting. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. The reflected waveform pulses although the screen itself is dark; Mira leans closer by a few centimeters. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "The recording kept going.",
+    "sfx_cue": "Room tone narrows, faint electrical hum."
+  },
+  {
+    "scene": 8,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen doorway, light switch beside frame",
+    "action": "Mira reaches for the light switch while keeping the phone aimed at the hallway.",
+    "camera": "Over-shoulder shot, phone foreground, switch and corridor in depth.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira's arm extends toward a wall switch, phone aimed down a narrow unlit hallway, deep negative space and cold rim light. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Her fingers hover, hesitate, then touch the switch; the phone speaker emits a tiny inhale. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "I should have turned on the light.",
+    "sfx_cue": "Finger brush, inhale close left."
+  },
+  {
+    "scene": 9,
+    "beat": "escalation",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen after ceiling light flickers on",
+    "action": "The ceiling light flickers, revealing the hallway empty and the phone recording timer still advancing.",
+    "camera": "Wide vertical frame, slight handheld tremor then locked hold.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira under a weak flickering ceiling light, empty hallway behind, phone screen glow against mustard cardigan, oppressive shadow geometry. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Light flickers three times; Mira checks the empty corridor, then sees the timer continue to climb. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "There was nothing there. It was still recording.",
+    "sfx_cue": "Electrical buzz, three light ticks."
+  },
+  {
+    "scene": 10,
+    "beat": "climax",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen wall behind Mira, darkness pooling at the edges",
     "action": "A pale hand-shaped shadow rises on the wall behind Mira; she turns and the wall is blank.",
     "camera": "Slow push toward wall, sudden whip-pan to Mira's empty doorway.",
-    "image_prompt": "Original horror anime climax, Mira turning toward a blank kitchen wall, pale hand-shaped shadow just dissolving, high contrast moonlight, no gore, vertical 9:16.",
-    "motion_prompt": "Shadow fingers unfold behind her, then vanish as she turns; hold on the empty wall.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira turns toward a blank kitchen wall as a pale hand-shaped shadow dissolves behind her, high-contrast moonlight, no gore, intense negative space. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Shadow fingers unfold behind her; Mira whips around, the shape vanishes, and the camera holds on the empty wall. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
     "narration": "The message ended. The breathing didn't.",
     "sfx_cue": "One sharp breath hit, then hard silence."
+  },
+  {
+    "scene": 11,
+    "beat": "cta",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Kitchen table, first grey light before dawn",
+    "action": "The phone stops recording; a new voice note appears with Mira's voice saying nothing at all.",
+    "camera": "Close-up on phone, slow pullback to isolated Mira.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Phone on table with a fresh abstract audio tile, Mira standing still in the background, grey dawn at window, dramatic restrained lighting. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. The waveform appears, stays flat, then disappears; Mira does not touch the phone. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "I didn't press record again.",
+    "sfx_cue": "Single notification tone, low room hum."
+  },
+  {
+    "scene": 12,
+    "beat": "cta",
+    "duration_s": 6,
+    "characters": [
+      "Mira"
+    ],
+    "setting": "Apartment kitchen at dawn",
+    "action": "Mira leaves the phone behind and walks into the lit hallway as the kitchen falls silent.",
+    "camera": "Static wide vertical shot, gentle pullback as she exits.",
+    "image_prompt": "Cinematic anime, dramatic lighting, original characters, vertical 9:16. Mira walking toward a softly lit hallway, phone abandoned in foreground, dawn light replacing the blue shadows, cinematic anime composition. Character continuity: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Rich atmospheric detail, coherent anatomy, clear silhouette separation, intentional composition, no text, no logos, no existing IP.",
+    "motion_prompt": "Cinematic anime motion, dramatic lighting, original characters, vertical 9:16. Mira crosses the doorway and exits; the phone screen remains dark and the frame holds on stillness. Preserve exact character designs: Mira: young adult woman, short ink-black bob, mustard cardigan, tired dark eyes, slim build. Smooth motivated movement, readable action, stable geography, controlled motion blur.",
+    "narration": "I won't listen a third time.",
+    "sfx_cue": "Soft footsteps, room tone returns."
   }
 ]
