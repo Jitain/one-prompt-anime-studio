@@ -71,22 +71,36 @@ def assemble(scenes, script_path, output_path):
         "# Render each scene in Google Flow / Gemini, then place the clips beside this script.",
         "# Target: 720x1280 (9:16), 30 fps; each generated scene is at most 8 seconds.",
         "command -v ffmpeg >/dev/null 2>&1 || { echo 'FFmpeg is required.' >&2; exit 1; }",
+        "command -v ffprobe >/dev/null 2>&1 || { echo 'ffprobe is required.' >&2; exit 1; }",
+        "# Each clip is trimmed to its scene duration_s; clips with no audio",
+        "# track (common from Gemini/Flow) get a silent track of that length.",
+        "workdir=$(mktemp -d)",
+        "trap 'rm -rf \"$workdir\"' EXIT",
+        ": > \"$workdir/concat.txt\"",
     ]
-    missing_check = " ".join(shlex.quote(name) for name in clips)
-    lines.append("for clip in " + missing_check + "; do")
-    lines.append("  [[ -f \"$clip\" ]] || { echo \"Missing clip: $clip\" >&2; exit 1; }")
-    lines.append("done")
-    inputs = " ".join("-i " + shlex.quote(name) for name in clips)
-    filters = []
-    for i in range(len(clips)):
-        filters.append("[{}:v]scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30,setsar=1,format=yuv420p[v{}]".format(i, i))
-        filters.append("[{}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[a{}]".format(i, i))
-    labels = "".join("[v{}][a{}]".format(i, i) for i in range(len(clips)))
-    filters.append(labels + "concat=n={}:v=1:a=1[outv][outa]".format(len(clips)))
-    command = "ffmpeg -y " + inputs + " -filter_complex " + shlex.quote(";".join(filters))
-    command += " -map '[outv]' -map '[outa]' -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -movflags +faststart "
-    command += shlex.quote(output_path)
-    lines.append(command)
+    for i, (clip, scene) in enumerate(zip(clips, scenes), 1):
+        duration = scene["duration_s"]
+        norm = "norm-{:02d}.mp4".format(i)
+        lines.append("[[ -f {} ]] || {{ echo {} >&2; exit 1; }}".format(
+            shlex.quote(clip), shlex.quote("Missing clip: " + clip)))
+        lines.append(
+            "if ffprobe -v error -select_streams a -show_entries stream=index "
+            "-of csv=p=0 {} | grep -q .; then audio_map='0:a:0'; else audio_map='1:a:0'; fi".format(
+                shlex.quote(clip)))
+        lines.append(
+            "ffmpeg -y -v error -i {clip} -f lavfi -t {dur} "
+            "-i anullsrc=channel_layout=stereo:sample_rate=48000 "
+            "-filter_complex '[0:v]trim=duration={dur},setpts=PTS-STARTPTS,"
+            "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,"
+            "fps=30,setsar=1,format=yuv420p[v]' "
+            "-map '[v]' -map \"$audio_map\" -t {dur} "
+            "-af 'aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo' "
+            "-c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k "
+            "\"$workdir/{norm}\"".format(clip=shlex.quote(clip), dur=duration, norm=norm))
+        lines.append("printf \"file '%s/%s'\\n\" \"$workdir\" {} >> \"$workdir/concat.txt\"".format(norm))
+    lines.append(
+        "ffmpeg -y -v error -f concat -safe 0 -i \"$workdir/concat.txt\" "
+        "-c copy -movflags +faststart " + shlex.quote(output_path))
     Path(script_path).write_text("\n".join(lines) + "\n", encoding="utf-8")
     try:
         Path(script_path).chmod(0o755)
