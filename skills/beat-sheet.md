@@ -32,7 +32,7 @@ Timed beats naming purpose, goal, obstacle, reveal/choice, emotional shift, dura
 10. **Balance and trim:** use dialogue for conflict, narration for invisible facts. Remove beats adding no causality, tension, character or comprehension; recalculate timing.
 
 ## Timing and dialogue guidance
-Use 4 seconds for a reveal, 6 for a reversal, and 8 for a reaction or hand-off. Avoid dense dialogue over complex movement; silence or a held expression can replace a line. Never narrate visible action.
+Use 4 seconds for a reveal, 6 for a reversal, and 8 for a reaction or hand-off. Avoid dense dialogue over complex movement. Silence or a held expression can replace a line; never narrate visible action.
 
 ## QA checklist — fail conditions
 - **Fail** if no compelling, readable hook exists by second 2.
@@ -60,4 +60,4 @@ Use 4 seconds for a reveal, 6 for a reversal, and 8 for a reaction or hand-off. 
 | 56–63s | **Climax begins at 80%:** Tavi climbs and pulls the silent rope. | Decisive action. |
 | 63–70s | The bell sounds; the star returns inside the cracked map. Tavi hears the village calling from within. Cut before answering. | Partial result and cliffhanger: rescue the voices or preserve the map? |
 
-**Sound and words:** No opening narration. Use water, paper and bell sounds; Eno gets one short line. Every scene establishes the goal, adds a clue, raises cost, changes interpretation or drives the climax.
+**Sound:** Water, paper and bell; Eno gets one line. Each scene changes the goal, clue, cost or decision.
