@@ -7,7 +7,7 @@ Turn a storyline into a paced vertical anime reel. Convert dramatic intention in
 Approved story bible and storyline; target runtime (normally 60–90 seconds per part); genre, audience and tone; desired cliffhanger or choice; optional CTA; 720x1280 framing and 4–8 second scene limits.
 
 ## Outputs
-Timed beats naming purpose, goal, obstacle, reveal/choice, emotional shift, duration, visual anchor, dialogue/narration and continuity hand-off. Include total runtime and final question or consequence.
+Timed beats naming purpose, goal, obstacle, reveal/choice, emotional shift, duration, visual anchor, dialogue/narration and continuity hand-off. Include total runtime and final consequence or question.
 
 ## Rules
 - **Hook by second 2.** Open on an arresting image, contradiction, danger or question—not premise explanation.
@@ -16,23 +16,23 @@ Timed beats naming purpose, goal, obstacle, reveal/choice, emotional shift, dura
 - Start the climax at or after 70% of runtime.
 - End on a cliffhanger, consequential choice or emotional button. A CTA is optional and must not replace the story ending.
 - Each scene lasts 4–8 seconds and has one primary job.
-- Keep dialogue brief and character-specific. Narrate only orientation or facts that cannot be shown; let visuals carry emotion and action.
+- Keep dialogue brief and character-specific. Narrate only facts that cannot be shown; let visuals carry emotion and action.
 - Cut repeated information, unpressured delays and explanations of visible action.
 
 ## Method
 1. **Set runtime:** choose 60–90 seconds and divide into 4–8 second scenes.
 2. **Design the hook:** pick the strongest image or contradiction; make it readable by second 2 and show what is at risk.
 3. **State the spine:** define protagonist goal, opposing force, cost of failure and dramatic question. Repair unclear causality before timing.
-4. **Build escalation:** make each beat change threat, knowledge, resources, relationship, time or route. Do not repeat an obstacle with louder effects.
+4. **Build escalation:** make each beat change threat, knowledge, resources, relationship, time or route.
 5. **Turn at midpoint:** around 45–55%, reveal information or force a choice that makes the original plan inadequate.
 6. **Narrow options:** make the cost personal and remove easy exits. Place the climax no earlier than 70%.
 7. **Make the climax an action:** the protagonist chooses or acts; coincidence cannot resolve the central question.
 8. **Choose the ending:** land on a new threat, unresolved question, irreversible choice or emotional consequence. Add a fitting CTA only after the story button.
 9. **Map clips:** assign 4–8 seconds, one visible action, one emotional shift and a clear end-state. Specify vertical framing and preserve continuity.
-10. **Balance and trim:** use dialogue for conflict, narration for concise transitions or invisible facts. Remove beats adding no causality, tension, character or comprehension; recalculate timing.
+10. **Balance and trim:** use dialogue for conflict, narration for invisible facts. Remove beats adding no causality, tension, character or comprehension; recalculate timing.
 
 ## Timing and dialogue guidance
-A 72-second part might use 10–14 scenes averaging 5–7 seconds. Four seconds suits a reveal; six can reverse an action; eight can hold a reaction or hand-off. Avoid dense dialogue over complex movement. Silence, impact and a held expression can replace a line. Never narrate visible action.
+A 72-second part might use 10–14 scenes averaging 5–7 seconds. Four seconds suits a reveal; six can reverse an action; eight can hold a reaction or hand-off. Avoid dense dialogue over complex movement. Silence or a held expression can replace a line. Never narrate visible action.
 
 ## QA checklist — fail conditions
 - **Fail** if no compelling, readable hook exists by second 2.
