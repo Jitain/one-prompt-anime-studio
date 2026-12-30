@@ -32,7 +32,7 @@ Timed beats naming purpose, goal, obstacle, reveal/choice, emotional shift, dura
 10. **Balance and trim:** use dialogue for conflict, narration for invisible facts. Remove beats adding no causality, tension, character or comprehension; recalculate timing.
 
 ## Timing and dialogue guidance
-A 72-second part might use 10–14 scenes averaging 5–7 seconds. Four seconds suits a reveal; six can reverse an action; eight can hold a reaction or hand-off. Avoid dense dialogue over complex movement. Silence or a held expression can replace a line. Never narrate visible action.
+Use 4 seconds for a reveal, 6 for a reversal, and 8 for a reaction or hand-off. Avoid dense dialogue over complex movement; silence or a held expression can replace a line. Never narrate visible action.
 
 ## QA checklist — fail conditions
 - **Fail** if no compelling, readable hook exists by second 2.
