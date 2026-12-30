@@ -60,4 +60,4 @@ Use 4 seconds for a reveal, 6 for a reversal, and 8 for a reaction or hand-off. 
 | 56–63s | **Climax begins at 80%:** Tavi climbs and pulls the silent rope. | Decisive action. |
 | 63–70s | The bell sounds; the star returns inside the cracked map. Tavi hears the village calling from within. Cut before answering. | Partial result and cliffhanger: rescue the voices or preserve the map? |
 
-**Sound:** Water, paper and bell; Eno gets one line. Each scene changes the goal, clue, cost or decision.
+**Sound:** Water, paper and bell; Eno gets one line.
