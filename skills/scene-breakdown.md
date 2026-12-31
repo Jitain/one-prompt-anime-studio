@@ -7,26 +7,26 @@ Turn a beat sheet into numbered, generator-ready vertical anime clips. Each scen
 Read the story bible and beat sheet, then read `schema/scene.schema.json`. Its exact required fields are `scene` (integer), `beat` (hook, escalation, twist, climax or cta), `duration_s` (number above zero, maximum 8), `characters` (non-empty array of names), `setting`, `action`, `camera`, `image_prompt`, `motion_prompt`, `narration` and `sfx_cue` (strings). It rejects extra properties. Dialogue/voice-over goes in `narration`; sound effects/music go in `sfx_cue`.
 
 ## Outputs
-Return ordered records with all eleven fields and no extras. State total runtime and show the sum of `duration_s`. Each record needs its beat, duration, characters, setting, one action, camera, image and motion prompts, narration (empty string if none) and a concrete sound cue.
+Return ordered records with all eleven fields. State runtime as the sum of `duration_s`. Include one action, prompts, narration (empty if none) and a concrete sound cue.
 
 ## Rules
 **One action:** One scene is one 4–8 second clip with one primary action and a clear start/end state. A small reaction may accompany it, but do not combine unrelated events. The hook event starts within 2 seconds of clip one; the whole hook is not a 2-second scene.
 
 **Split and merge:** Split a beat containing several actions, locations or reveals. Merge a tiny glance or pause only when it shares the neighbouring beat's moment and dramatic purpose. Never merge unrelated events just to reduce scene count.
 
-**Honest runtime:** Total runtime is the sum of all scene durations. Write it explicitly, e.g. “4 + 5 + 6 + 5 = 20 seconds”. Do not use an assumed average. For a 60–90 second target, adjust the list until the actual sum is in range.
+**Honest runtime:** Add every duration and write the equation, e.g. “4 + 5 + 6 + 5 = 20 seconds”. For a 60–90 second target, adjust the list until the sum is in range.
 
-**Dialogue timing:** Conversational narration often needs 2–3 words per second; dramatic delivery may need less. A 5-second scene cannot comfortably carry 30 words plus complex action. Read lines aloud, allow pauses and sound, then shorten or split. Silence is valid.
+**Dialogue timing:** Allow roughly 2–3 spoken words per second, often less for drama. Read lines aloud with pauses; shorten or split lines that crowd the action. Silence is valid.
 
-**Transitions:** Cut on action when movement continues; use a match cut when shape, direction or composition links moments; use a cliffhanger cut to carry a reveal forward. Preserve geography, eyelines and screen direction.
+**Transitions:** Cut on continuing action, match similar shapes or directions, or cliffhanger on a reveal. Preserve geography, eyelines and screen direction.
 
-**Continuity ledger:** Track who is present and where, what each person holds and wears, and the location/state of important props. Update only when action changes something. A key pocketed in one scene cannot reappear on the floor in the next.
+**Continuity ledger:** Track character positions, clothing, held objects and prop states. Update only when action changes them; a pocketed key cannot reappear on the floor.
 
-**Schema discipline:** Number `scene` from 1 without gaps. Use only allowed `beat` values. Keep `duration_s` above zero and at most 8; include at least one named character. Required text fields cannot be blank, except `narration`, which may be empty. Serialised records must be valid JSON.
+**Schema discipline:** Number `scene` from 1 without gaps; use allowed `beat` values and valid JSON. Include a named character. Required text fields cannot be blank except `narration`.
 
 ## Method
-1. Read the story bible, beat sheet and schema; note required fields and allowed beat values.
-2. Mark hook, escalation, twist, climax and CTA moments, plus the intended viewer response.
+1. Read the story bible, beat sheet and schema fields.
+2. Mark the five beat types and intended viewer response.
 3. Convert beats into visible actions. Split when action/focus changes; merge only dependent micro-beats.
 4. Assign 4–8 seconds per scene. Start the hook event within 2 seconds; reserve the final scene for cliffhanger or choice CTA.
 5. Fill all eleven fields; keep action, camera and both prompts aligned.
@@ -59,4 +59,4 @@ Original characters: Mira, a mapmaker in a mustard-yellow coat with a teal satch
 | 3 | twist | 6s | Orin steps from behind the gate holding an identical light; over-shoulder, pan to Orin. | “The caretaker had one too.” / gate creak, low pulse |
 | 4 | cta | 5s | Both lights point toward a dark stair; low wide shot, locked camera. | “Which one should she follow?” / rising tone, silence |
 
-**Runtime:** 4 + 5 + 6 + 5 = **20 seconds**. For scene 1, map the table to the schema: `scene: 1`, `beat: "hook"`, `duration_s: 4`, `characters: ["Mira"]`, `setting: "old glasshouse aisle"`, `action: "a blue light appears inside Mira's closed satchel"`, `camera: "tight insert, quick push-in"`, `image_prompt` describes that vertical frame, `motion_prompt` animates the light, `narration: "It was inside her bag."`, `sfx_cue: "sharp chime"`. Use the same mapping for the remaining scenes.
+**Runtime:** 4 + 5 + 6 + 5 = **20 seconds**.
