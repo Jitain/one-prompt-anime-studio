@@ -4,7 +4,7 @@
 Turn a beat sheet into numbered, generator-ready vertical anime clips. Each scene communicates one clear action and joins smoothly to the next. Aim for 4–8 seconds per scene. The opening hook's key visual event begins within its first 2 seconds; the final scene ends on a cliffhanger or viewer-choice call to action.
 
 ## Inputs
-Read the story bible and beat sheet, then read `schema/scene.schema.json`. Its exact required fields are `scene` (integer), `beat` (hook, escalation, twist, climax or cta), `duration_s` (number above zero, maximum 8), `characters` (non-empty array of names), `setting`, `action`, `camera`, `image_prompt`, `motion_prompt`, `narration` and `sfx_cue` (strings). The schema rejects additional properties. Do not substitute id, visual, dialogue or sound: put spoken dialogue/voice-over in `narration`, and sound effects/music cues in `sfx_cue`.
+Read the story bible and beat sheet, then read `schema/scene.schema.json`. Its exact required fields are `scene` (integer), `beat` (hook, escalation, twist, climax or cta), `duration_s` (number above zero, maximum 8), `characters` (non-empty array of names), `setting`, `action`, `camera`, `image_prompt`, `motion_prompt`, `narration` and `sfx_cue` (strings). It rejects extra properties. Dialogue/voice-over goes in `narration`; sound effects/music go in `sfx_cue`.
 
 ## Outputs
 Return ordered records with all eleven fields and no extras. State total runtime and show the sum of `duration_s`. Each record needs its beat, duration, characters, setting, one action, camera, image and motion prompts, narration (empty string if none) and a concrete sound cue.
