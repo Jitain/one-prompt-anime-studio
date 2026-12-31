@@ -1,60 +1,55 @@
 # Anime Visual Prompts
 
 ## Purpose
-Create one clear image-generation prompt and one matching motion/video prompt for every scene in a vertical anime story. The output should look like consecutive shots from the same original production, not a collection of unrelated attractive pictures. A prompt is successful when the viewer can recognise the character, understand the scene's single story action, read the composition on a phone, and see continuity with the shots before and after it. Work for a 720x1280 frame (9:16) and a short 4–8 second clip.
+Write one self-contained image prompt and one matching motion prompt for every scene in a vertical anime story. The goal is continuity: consecutive clips should look like one production, with recognisable characters, a stable visual style and story-accurate details. Target 720x1280 (9:16) and a 4–8 second clip per scene.
 
 ## Inputs
-Use the story bible, character sheet, scene breakdown, beat intention, setting notes and any established visual references. Before writing prompts, collect each character's exact identifying descriptors: name, hair shape and colour, eye colour, outfit pieces and colours, footwear, and distinctive accessories. Also note the fixed visual style phrase, recurring locations, important props, character positions and current prop state. If a character sheet reference image exists, treat it as the identity anchor for every prompt featuring that character; do not assume the generator will remember an earlier scene.
+Use the story bible, character sheet, scene breakdown, beat intention and established location/prop notes. Before prompting, record each character's exact hair shape and colour, eye colour, outfit, footwear and distinctive accessories. Record the single style phrase, recurring locations, important props and their current state. Use the character sheet reference image whenever the generator supports reference images; do not rely on memory from a previous prompt.
 
 ## Outputs
-Produce one self-contained image prompt and one motion prompt per scene. Each image prompt must repeat the character identity details needed in that frame, the exact style-lock phrase, vertical composition, visible action, setting, camera framing, lighting and negative constraints. The motion prompt should describe only movement that can happen during that scene's 4–8 seconds: subject movement, environmental movement and camera movement. Keep the two prompts consistent with the scene record and with each other.
+Create an image prompt and a compatible motion prompt for each scene. Each image prompt states character identity, visible action, setting, camera/composition, lighting/mood, the exact style phrase and negative constraints. The motion prompt animates that same action during the clip without adding a new story event.
 
 ## Rules
-**Lock character identity.** Repeat the same exact hair, eyes, outfit and accessory descriptors in every prompt where the character appears. Do not shorten “short wavy ink-black hair, amber eyes, rust-red hooded jacket, brass compass pendant” to “dark-haired girl” later. Refer to the character sheet reference whenever the tool supports it. Do not add costume changes, scars or accessories unless the story explicitly introduces them.
+**Identity lock:** Repeat the exact hair, eyes, outfit and accessory descriptors every time a character appears. Do not shorten or paraphrase them between scenes. For example, keep “short wavy ink-black hair, amber eyes, rust-red hooded jacket, brass compass pendant” verbatim. Use the character sheet reference and never invent costume changes or new features.
 
-**Lock the style.** Choose one concise named style phrase for the whole story, such as “original hand-painted cinematic anime, clean expressive linework, textured cel shading”. Paste that phrase verbatim into every prompt. Do not swap synonyms, change rendering methods or drift into photorealism between scenes. The phrase describes a broad original look; do not request imitation of a living artist, studio, franchise or existing character.
+**Style lock:** Choose one named phrase for the whole story, such as “original hand-painted cinematic anime, clean expressive linework, textured cel shading”. Paste it verbatim into every prompt. Do not change synonyms, rendering method or realism level from shot to shot. Do not request imitation of a living artist, studio, franchise or existing character.
 
-**Compose for a phone.** Specify a vertical 9:16 frame at 720x1280. State where the subject sits (for example, centre-left in the middle third), what remains visible, and whether the shot is close, medium or wide. Keep faces, hands and story-critical props inside safe margins. Leave clear negative space near the top or bottom for subtitles and interface overlays; do not put an eye, clue or important action there. Avoid crowding the narrow frame with unnecessary scenery.
+**Vertical composition:** Specify 9:16, 720x1280. State shot size and subject placement (for example, medium shot, subject centre-left). Keep faces, hands and story-critical props inside safe margins. Leave uncluttered space near the top or bottom for subtitles and interface overlays. Do not place a clue or important expression in that reserved space. Keep the narrow frame simple and readable.
 
-**Use precise camera language.** Name shot size, angle and movement. Examples include “medium close-up, eye-level, locked camera”, “low-angle wide shot, slow push-in”, or “over-shoulder close-up, gentle pan right”. For a 4–8 second clip, describe one restrained camera move at most. Do not combine a whip pan, orbit, zoom and crane move in one short shot. Keep screen direction and eyelines consistent with adjacent scenes.
+**Camera:** Name shot size, angle and movement: “medium close-up, eye-level, locked camera” or “low-angle wide shot, slow push-in”. Use at most one restrained camera move in a 4–8 second clip. Avoid stacking zooms, pans and orbits. Preserve screen direction and eyelines across adjacent scenes.
 
-**Match lighting to the beat.** Choose a motivated source and mood: cold window light for uncertainty, warm lantern light for safety, a sharp backlight for a reveal, or a brief flash for impact. Describe direction, softness and palette. Escalation can tighten contrast; a tender beat can soften it. Lighting must support the story emotion rather than decorate it at random.
+**Lighting and story match:** Choose a motivated light source and mood that reinforce the beat: cold window light for uncertainty, warm lantern light for safety, or sharp backlight for a reveal. Describe direction and softness. Every visible element must be supported by the beat or continuity. Do not add generic flowers, crowds, neon, moons or pretty scenery just to decorate the image.
 
-**Make every detail literal.** Every visible character, object, weather effect and background feature must belong to the scene beat or established continuity. Do not add generic cherry blossoms, neon signs, crowds, dramatic moons or decorative ruins simply because they look attractive. If the beat is a character discovering a wet footprint in a quiet corridor, show that footprint and corridor; do not replace the clue with a spectacular unrelated skyline.
+**Continuity and negatives:** Keep location layout, time, weather, props, costume and prop state consistent. If a character picks up a key, it must not reappear on the floor in the next scene. Forbid likely errors: extra or duplicate characters, readable text, captions, logos, watermarks, deformed hands, extra fingers, missing accessories, outfit/hair changes, style changes and cropped story-critical details.
 
-**Protect continuity.** Carry the same location layout, time-of-day, weather, prop design and prop state across consecutive scenes unless the beat changes them. If a character picks up a key, the next shot must not show it still on the floor. Preserve clothing, hand occupancy, screen direction and relative positions. State the continuity detail explicitly when a generator might otherwise reset it.
-
-**Forbid common errors.** Include negatives appropriate to the shot: no extra characters, no duplicate character, no readable text, no captions, no logos or watermarks, no deformed hands or extra fingers, no missing accessories, no outfit or hair changes, no style change, no unintended props, no cropped face or story-critical object. Avoid overloading the negative list with contradictions; forbid the likely failure modes.
-
-Use this reliable prompt order: **subject and identity + action + setting + camera and composition + lighting and mood + exact style phrase + negatives**. Put the most important information first. Write concrete visible descriptions, not vague praise such as “beautiful”, “epic” or “high quality”.
+Use this prompt order: **subject + action + setting + camera/composition + lighting/mood + style + negatives**. Be concrete; vague praise such as “beautiful” or “epic” is not a visual instruction.
 
 ## Method
-1. Read the scene's beat, action and continuity notes. Identify what the viewer must notice in this single frame.
-2. Copy the character's canonical descriptors from the character sheet. Include every visible character and no unlisted extras.
-3. Copy the story's style-lock phrase exactly. Do not rewrite it for variety.
-4. Describe the action as a visible pose or change, then name the location and only the props or environmental details required by the beat.
-5. Choose a shot size, angle and one camera movement. Place the subject and important prop within vertical safe margins, reserving subtitle space.
-6. Select lighting that reinforces the beat and remains plausible for the location and time.
-7. Add targeted negatives. Write the image prompt, then derive a short motion prompt that animates the same action without inventing a second event.
-8. Compare the prompt with the previous and next scene. Correct any identity, prop, location, screen-direction or state mismatch.
+1. Identify the single thing the viewer must notice in the scene.
+2. Copy exact character descriptors and the style-lock phrase from the story bible.
+3. Describe the visible action, setting and only the props required by the beat.
+4. Choose shot size, angle, one camera move and subject placement; reserve subtitle-safe space.
+5. Match lighting to the beat and established time/location.
+6. Add targeted negatives, then write a motion prompt for the same action.
+7. Compare with the previous and next scenes; fix identity, prop, location and screen-direction mismatches.
 
 ## QA checklist
-- FAIL if the frame is not specified as vertical 9:16 / 720x1280.
-- FAIL if a recurring character's exact hair, eyes, outfit or accessory descriptors are missing or changed.
+- FAIL if 9:16 / 720x1280 framing is absent.
+- FAIL if a recurring character's hair, eyes, outfit or accessory descriptors change or are omitted.
 - FAIL if an available character-sheet reference is ignored or contradicted.
-- FAIL if the style phrase is missing, paraphrased or replaced by a different visual style.
-- FAIL if the shot has no clear size, angle or composition, or places critical details in subtitle-safe margins.
-- FAIL if the camera instructions demand several incompatible moves in one 4–8 second clip.
-- FAIL if lighting contradicts the setting or weakens the intended story beat.
-- FAIL if any visible element is decorative invention rather than something supported by the beat or continuity.
-- FAIL if consecutive scenes disagree about location, prop position/state, costume, screen direction or who is holding what.
-- FAIL if extra characters, text, logos, watermarks, malformed hands or unintended style changes are not forbidden where relevant.
-- FAIL if image and motion prompts describe different actions or characters.
-- FAIL if any prompt uses copyrighted characters, franchises or imitation instructions, or includes personal details.
+- FAIL if the exact style phrase is missing or altered.
+- FAIL if shot size, angle or subject placement is unclear, or subtitles would cover a critical detail.
+- FAIL if the clip asks for several incompatible camera moves.
+- FAIL if lighting conflicts with the beat or setting.
+- FAIL if decorative elements are unsupported by the story.
+- FAIL if adjacent scenes disagree about costume, location, prop state or screen direction.
+- FAIL if likely errors such as extra characters, text, watermarks or malformed hands are not forbidden.
+- FAIL if image and motion prompts depict different actions.
+- FAIL if any prompt uses copyrighted IP or personal details.
 
 ## Mini example
-Original character: Nera Vale has short wavy ink-black hair, amber eyes, a rust-red hooded jacket, dark charcoal trousers and a brass compass pendant. The fixed style phrase is “original hand-painted cinematic anime, clean expressive linework, textured cel shading”.
+Original character Nera Vale: short wavy ink-black hair, amber eyes, rust-red hooded jacket, dark charcoal trousers and brass compass pendant. Style lock: “original hand-painted cinematic anime, clean expressive linework, textured cel shading”.
 
-**Weak prompt:** “A cool anime girl finds a compass in a mysterious alley, dramatic lighting, beautiful background.”
+**Weak:** “A cool anime girl finds a compass in a mysterious alley, dramatic lighting, beautiful background.”
 
-**Fixed prompt:** “Nera Vale, short wavy ink-black hair, amber eyes, rust-red hooded jacket, dark charcoal trousers and brass compass pendant, crouches to lift the same brass compass from a shallow rain puddle in the narrow stone alley established in the previous scene; medium close-up from a slightly low eye-level angle, Nera placed centre-left with her face and hand fully inside frame, compass clearly visible in the middle third, clean dark space along the lower edge for subtitles; one soft amber street-lantern reflection crosses the wet stones while cool blue night fill keeps the mood uneasy; vertical 9:16, 720x1280; original hand-painted cinematic anime, clean expressive linework, textured cel shading; no extra characters, no added signs or flowers, no readable text, no logo or watermark, no deformed hands or extra fingers, no missing pendant, no outfit or hairstyle changes, no style drift.” Motion: “Over six seconds, Nera's right hand closes around the compass and lifts it slowly; the puddle ripples once, camera makes a gentle push-in, no other action.”
+**Fixed:** “Nera Vale, short wavy ink-black hair, amber eyes, rust-red hooded jacket, dark charcoal trousers and brass compass pendant, crouches to lift the same brass compass from a rain puddle in the narrow stone alley established in the previous scene; medium close-up, slightly low eye-level angle, Nera centre-left, face and hand fully visible, compass in the middle third, clear lower subtitle space; soft amber street-lantern reflection on wet stones, cool blue night fill for an uneasy mood; vertical 9:16, 720x1280; original hand-painted cinematic anime, clean expressive linework, textured cel shading; no extra characters, signs, flowers, text, logos, watermarks, deformed hands, extra fingers, missing pendant, outfit or hairstyle changes, or style drift.” Motion: “Over six seconds, Nera closes her right hand around the compass and lifts it slowly; the puddle ripples once as the camera gently pushes in.”
