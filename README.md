@@ -77,3 +77,27 @@ setting, action, camera, image_prompt, motion_prompt, narration, sfx_cue`.
 Hook ≤3s, every scene ≤8s, exactly one climax starting at 70–85% of the
 runtime. Existing `scenes.json` files (e.g. the two examples) work with
 `generate` / `narrate` / `captions` / `assemble` unchanged.
+
+## Dream Scroller mode (`dream.py`) — takes over @dream.scroller generation
+
+One prompt -> story beats (hook/counter HUD/cliffhanger) -> dense timed-beat
+Flow prompts (character lock) -> import Flow clips -> acted TTS (Aria/Helio
+distinct voices) -> original SFX -> small bottom subs + HUD -> assemble ->
+cover/caption/comment/alignment pack -> QA gates (contact sheet, audio
+gate, predictor score).
+
+```bash
+python dream.py plan "brother titans, seal breaking" --title "VAJRA vs KAAL-AGNI" --part 2 --outdir out
+# ONLY manual step: generate 4 clips in Google Flow (Pro credits have no API)
+# from out/FLOW-PROMPTS.md (Veo 3.1 Lite, 9:16, 8s, watermark off), download.
+python dream.py import-clips --outdir out --from ~/Downloads
+python dream.py pack --outdir out
+python dream.py qa --outdir out
+# or all at once when clips already exist:
+python dream.py all "prompt" --title T --outdir out --from CLIPDIR
+```
+
+Output pack: `reel.mp4`, `cover.jpg`, `caption.txt`, `comment.txt`,
+`alignment.md`, `contact.jpg`, `QA.md`, `beats.json`, `FLOW-PROMPTS.md`.
+Sample: `sample-part2/` (VAJRA Part 2 built end-to-end from Flow fixture clips).
+Tests: `python -m pytest test_dream.py` (or run functions directly).
